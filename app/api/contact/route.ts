@@ -55,7 +55,7 @@ export async function POST(req: NextRequest) {
       const transporter = createTransporter();
 
       // TODO: replace FIRM_EMAIL with actual firm email
-      const firmEmail = process.env.FIRM_EMAIL ?? "info@tanyataxsolutions.com";
+      const firmEmail = process.env.FIRM_EMAIL ?? "sanjeevy14122@gmail.com";
 
       const htmlBody = `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
@@ -102,7 +102,7 @@ export async function POST(req: NextRequest) {
               <p>Our team typically responds within <strong>24 hours</strong>.</p>
               <p style="margin-top:24px; color:#6b7280; font-size:13px;">
                 Tanya Income Tax &amp; GST Solutions<br/>
-                📍 Ghaziabad, NCR | 📞 +91 99999 99999 | 🌐 Mon–Sat 10AM–7PM
+                📍 Ghaziabad, NCR | 📞 +91 9911371761 | 🌐 Mon–Sat 10AM–7PM
               </p>
             </div>
           </div>

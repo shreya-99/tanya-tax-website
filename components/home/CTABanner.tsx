@@ -53,7 +53,7 @@ export default function CTABanner() {
           </Link>
           {/* TODO: replace with actual WhatsApp number */}
           <a
-            href="https://wa.me/919999999999"
+            href="https://wa.me/919911371761"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-8 py-4 rounded-lg font-bold text-sm border-2 transition-colors hover:bg-navy hover:text-white focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-navy"

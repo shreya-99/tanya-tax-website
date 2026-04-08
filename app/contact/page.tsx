@@ -445,7 +445,7 @@ export default function ContactPage() {
                     </p>
                     {/* TODO: replace with actual office address */}
                     <p className="text-sm text-gray-700">
-                      123, Sector 5, Vasundhara,
+                      4th floor, Mahaluxmi Tower, RDC,
                       <br />
                       Ghaziabad, Uttar Pradesh 201012
                     </p>
@@ -463,10 +463,10 @@ export default function ContactPage() {
                     </p>
                     {/* TODO: replace with actual phone number */}
                     <a
-                      href="tel:+919999999999"
+                      href="tel:+919911371761"
                       className="text-sm text-gray-700 hover:text-blue-600 transition-colors"
                     >
-                      +91 99999 99999
+                      +91 9911371761
                     </a>
                   </div>
                 </li>
@@ -482,10 +482,10 @@ export default function ContactPage() {
                     </p>
                     {/* TODO: replace with actual email address */}
                     <a
-                      href="mailto:info@tanyataxsolutions.com"
+                      href="mailto:sanjeevy14122@gmail.com"
                       className="text-sm text-gray-700 hover:text-blue-600 transition-colors"
                     >
-                      info@tanyataxsolutions.com
+                      sanjeevy14122@gmail.com
                     </a>
                   </div>
                 </li>
@@ -512,7 +512,7 @@ export default function ContactPage() {
             {/* WhatsApp CTA */}
             {/* TODO: replace with actual WhatsApp number */}
             <a
-              href="https://wa.me/919999999999?text=Hello%2C%20I%20need%20help%20with%20tax%20services."
+              href="https://wa.me/919911371761?text=Hello%2C%20I%20need%20help%20with%20tax%20services."
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-3 py-4 px-6 rounded-xl font-bold text-white text-sm transition-transform hover:scale-105 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-green-400"

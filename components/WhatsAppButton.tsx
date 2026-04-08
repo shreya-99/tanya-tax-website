@@ -1,7 +1,7 @@
 "use client";
 
 // TODO: replace with actual WhatsApp number
-const WHATSAPP_URL = "https://wa.me/919999999999?text=Hello%2C%20I%20need%20help%20with%20GST%2FTax%20services.";
+const WHATSAPP_URL = "https://wa.me/919911371761?text=Hello%2C%20I%20need%20help%20with%20GST%2FTax%20services.";
 
 export default function WhatsAppButton() {
   return (

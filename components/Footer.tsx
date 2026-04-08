@@ -21,7 +21,7 @@ const quickLinks = [
 ];
 
 // TODO: replace WhatsApp URL with actual number
-const WHATSAPP_URL = "https://wa.me/919999999999";
+const WHATSAPP_URL = "https://wa.me/919911371761";
 // TODO: replace LinkedIn URL with actual profile
 const LINKEDIN_URL = "https://linkedin.com/company/tanya-tax-solutions";
 // TODO: replace Facebook URL with actual page
@@ -151,7 +151,7 @@ export default function Footer() {
               />
               {/* TODO: replace with actual office address */}
               <span>
-                123, Sector 5, Vasundhara,
+                4th floor, Mahaluxmi Tower, RDC,
                 <br />
                 Ghaziabad, UP 201012
               </span>
@@ -160,20 +160,20 @@ export default function Footer() {
               <Phone className="w-4 h-4 shrink-0 text-gold" aria-hidden="true" />
               {/* TODO: replace with actual phone number */}
               <a
-                href="tel:+919999999999"
+                href="tel:+919911371761"
                 className="hover:text-gold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded"
               >
-                +91 99999 99999
+                +91 9911371761
               </a>
             </li>
             <li className="flex items-center gap-2 text-sm text-white/70">
               <Mail className="w-4 h-4 shrink-0 text-gold" aria-hidden="true" />
               {/* TODO: replace with actual email address */}
               <a
-                href="mailto:info@tanyataxsolutions.com"
+                href="mailto:sanjeevy14122@gmail.com"
                 className="hover:text-gold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded"
               >
-                info@tanyataxsolutions.com
+                sanjeevy14122@gmail.com
               </a>
             </li>
             <li className="flex items-center gap-2 text-sm text-white/70">

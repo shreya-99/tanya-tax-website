@@ -38,9 +38,9 @@ const localBusinessSchema = {
     addressCountry: "IN",
   },
   // TODO: replace with actual phone number
-  telephone: "+91-9999999999",
+  telephone: "+91-9911371761",
   // TODO: replace with actual email
-  email: "info@tanyataxsolutions.com",
+  email: "sanjeevy14122@gmail.com",
   // TODO: replace with actual domain URL
   url: "https://tanyataxsolutions.com",
   openingHoursSpecification: [
